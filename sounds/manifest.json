@@ -8,7 +8,7 @@
   { "file": "raus.m4a", "label": "Raus", "emoji": "", "key": "7", "color": "#ffb454" },
   { "file": "spass.m4a", "label": "Spasss", "emoji": "", "key": "8", "color": "#ffb454" },
   { "file": "hund.m4a", "label": "Hund", "emoji": "", "key": "9", "color": "#ffb454" },
-  { "file": "charakter.m4a", "label": "Charakter", "emoji": "", "key": "w", "color": "#ffb454" },
+  { "file": "charakter.m4a", "label": "Charakter", "emoji": "", "key": "q", "color": "#ffb454" },
   { "file": "Wassermann.mp3", "label": "Wassermann", "emoji": "", "key": "w", "color": "#ffb454" },
   { "file": "Güstrow.mp3", "label": "Güstrow", "emoji": "", "key": "e", "color": "#ffb454" },
   { "file": "FrolicMeme.m4a", "label": "Lustig", "emoji": "", "key": "r", "color": "#ffb454" },
